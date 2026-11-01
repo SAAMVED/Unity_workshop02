@@ -1,36 +1,41 @@
 # 🪙 Coin Collector Game
 
-A 2D arcade-style coin collection game developed using **Unity and C#**. The player controls a catcher to collect falling coins while avoiding bombs. The objective is to reach the target score without losing all available lives.
+A 2D arcade-style game developed using **Unity 6 and C#**, where players control a catcher to collect falling coins while avoiding dangerous bombs. Test your reflexes, aim for the target score, and survive with your limited lives!
 
-## 🎮 Game Overview
+## 🎮 About the Game
 
-Coin Collector is a simple yet engaging arcade game that tests the player's reflexes and timing. Coins and bombs fall from the top of the screen at random horizontal positions, and the player must collect coins while avoiding bombs.
+**Coin Collector** is a simple yet engaging arcade game built with Unity. Coins and bombs spawn randomly and fall from the top of the screen. The player must move the catcher horizontally to collect coins, increase their score, and avoid bombs.
+
+The objective is simple: **Collect 20 coins without losing all 3 lives!**
 
 ## ✨ Features
 
-- **Player Movement:** Move the catcher horizontally to collect falling objects.
-- **Random Object Spawning:** Coins and bombs spawn at random positions.
-- **Scoring System:** Earn one point for every coin collected.
-- **Lives System:** Start with 3 lives. Each bomb collision costs one life.
-- **Win Condition:** Collect 20 coins to win the game.
+- **Player Movement:** Control the catcher using keyboard arrow keys.
+- **Random Object Spawning:** Coins and bombs spawn at random horizontal positions.
+- **Scoring System:** Earn 1 point for every coin collected.
+- **Lives System:** Start with 3 lives. Each bomb collision reduces your lives by 1.
+- **Victory Condition:** Collect 20 coins to win the game.
 - **Game Over Condition:** Lose all 3 lives to end the game.
+- **Game UI:** Displays the player's score and remaining lives.
 - **Visual Feedback:** Dedicated victory and game-over screens with transition effects.
-- **Collision Detection:** Uses Unity's 2D physics and trigger colliders.
+- **Collision Detection:** Uses Unity's 2D physics system and trigger colliders.
 
 ## 🕹️ Controls
 
 | Key | Action |
+|:---:|---|
+| ⬅️ Left Arrow | Move the catcher left |
+| ➡️ Right Arrow | Move the catcher right |
+
+## 🛠️ Technologies & Tools
+
+| Technology | Purpose |
 |---|---|
-| ← Left Arrow | Move catcher left |
-| → Right Arrow | Move catcher right |
-
-## 🛠️ Technologies Used
-
-- **Unity 6** – Game development engine
-- **C#** – Game logic and scripting
-- **Unity 2D Physics** – Collision and trigger detection
-- **TextMeshPro** – In-game UI and text rendering
-- **Git & GitHub** – Version control and project hosting
+| Unity 6 | 2D game development |
+| C# | Game logic and scripting |
+| Unity 2D Physics | Collision and trigger detection |
+| TextMeshPro | In-game UI and text rendering |
+| Git & GitHub | Version control and project hosting |
 
 ## 📂 Project Structure
 
@@ -59,39 +64,59 @@ Coin_Collector_Game/
 └── README.md
 ```
 
-## 🚀 How to Run the Project
+## 🚀 Getting Started
 
-1. Clone this repository:
+Follow these steps to run the project locally.
 
-   ```bash
-   git clone https://github.com/SAAMVED/Unity_workshop
-   ```
+### Prerequisites
 
-2. Open **Unity Hub**.
-3. Click **Add Project from Disk**.
-4. Select the cloned `WorkShop2` folder.
-5. Open the project using a compatible Unity 6 editor.
-6. Open the `Main` scene from `Assets/Scenes/`.
-7. Press the **Play** button to start the game.
+- Unity Hub
+- Unity 6 Editor
+- Git
+
+### Installation & Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/SAAMVED/Unity_workshop.git
+```
+
+**2. Open Unity Hub.**
+
+**3. Add the project:**
+- Click on **Add Project from Disk**.
+- Navigate to the cloned repository.
+- Select the `WorkShop2` folder.
+
+**4. Open the project** using a compatible Unity 6 editor.
+
+**5. Open the Main scene:**
+
+```text
+Assets/Scenes/Main.unity
+```
+
+**6. Press the Play button** in Unity Editor to start playing!
 
 ## 🎯 Game Rules
 
-- Collect coins to increase your score.
-- Avoid bombs to preserve your lives.
-- Reach **20 points** to win.
-- Lose all **3 lives** and the game is over.
+1. Use the left and right arrow keys to control the catcher.
+2. Collect falling coins to increase your score.
+3. Avoid falling bombs to protect your remaining lives.
+4. Reach **20 points** to win the game.
+5. Lose all **3 lives** and the game ends.
 
-## 👩‍💻 Developer
+## 👨‍💻 Developer
 
-**Anshx**
+**Ansh**
 
 B.Tech – Computer Science and Engineering (AI & ML)
 
 ## 🔗 Repository
 
-https://github.com/SAAMVED/Unity_workshop
-
+[GitHub – Unity Workshop](https://github.com/SAAMVED/Unity_workshop)
 
 ---
 
-*Developed with Unity and C#.*
+*Developed with ❤️ using Unity 6 and C#.*
