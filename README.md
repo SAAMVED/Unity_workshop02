@@ -64,7 +64,7 @@ Coin_Collector_Game/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/iswekshasingh/WorkShop2.git
+   git clone https://github.com/SAAMVED/Unity_workshop
    ```
 
 2. Open **Unity Hub**.
@@ -83,7 +83,7 @@ Coin_Collector_Game/
 
 ## 👩‍💻 Developer
 
-**Sweksha Singh**
+**Anshx**
 
 B.Tech – Computer Science and Engineering (AI & ML)
 
